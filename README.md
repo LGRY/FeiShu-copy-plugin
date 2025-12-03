@@ -57,13 +57,13 @@
 2. 打开浏览器，访问 `chrome://extensions/` (Chrome) 或 `edge://extensions/` (Edge)
 3. 开启右上角的"开发者模式"
 4. 点击"加载已解压的扩展程序"
-5. 选择 `feishu-copy-helper` 文件夹
+5. 选择 `FeiShu-copy-plugin` 文件夹
 6. 安装完成！
 
 ## 📁 文件结构
 
 ```
-feishu-copy-helper/
+FeiShu-copy-plugin/
 ├── manifest.json          # 扩展配置文件
 ├── content.js             # 核心功能脚本
 ├── popup.html             # 弹窗界面
